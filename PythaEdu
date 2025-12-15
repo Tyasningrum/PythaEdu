@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Materi Pythagoras Interaktif</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0b0c2b, #1a1a5a);
+    color: #fefefe;
+  }
+
+  header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(90deg, #1a1a5a, #2b2b7a);
+    border-bottom: 5px solid #3a3acb;
+  }
+
+  header h1 {
+    font-size: 40px;
+    color: #fefefe;
+    font-weight: 700;
+  }
+
+  header p {
+    color: #cdd0ff;
+    font-size: 25px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .materi-card {
+    background: #1f1f4a;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 40px;
+    border: 2px solid #4a4aff;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .materi-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 16px;
+    background: #2b2b7a;
+  }
+
+  .materi-card-content h2 {
+    color: #7f7fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+  }
+
+  .materi-card-content p {
+    color: #cdd0ff;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+
+  .link-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #4a4aff, #7f7fff);
+    color: #fefefe;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 10px;
+    transition: background 0.3s;
+  }
+
+  .link-btn:hover {
+    background: linear-gradient(90deg, #2b2b7a, #9b9bff);
+  }
+
+  h2.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 50px;
+    text-align: center;
+  }
+
+  .box {
+    background: #1f1f4a;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    border: 2px solid #4a4aff;
+  }
+
+  .box h3 {
+    color: #7f7fff;
+    font-size: 22px;
+    margin-top: 0;
+  }
+
+  .item {
+    background: #2b2b7a;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 14px;
+    border: 2px solid transparent;
+  }
+
+  .item:hover {
+    border-color: #7f7fff;
+    transform: translateY(-4px);
+    transition: 0.3s;
+  }
+
+  .item p {
+    margin: 8px 0;
+    color: #dcdcff;
+  }
+
+  footer {
+    text-align: center;
+    color: #cdd0ff;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 1px solid #2b2b7a;
+    font-size: 14px;
+  }
+
+  /* Profil Tim */
+  .team-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+  }
+
+  .team-section h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #7f7fff;
+    margin-bottom: 40px;
+  }
+
+  .team-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .team-card {
+    background: #1f1f4a;
+    border: 2px solid #4a4aff;
+    border-radius: 16px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+  }
+
+  .team-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+    background: #2b2b7a;
+  }
+
+  .team-card h3 {
+    color: #7f7fff;
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .team-card p {
+    color: #cdd0ff;
+    font-size: 14px;
+    margin: 0;
+  }
+
+  @media (max-width: 700px) {
+    .materi-card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .materi-card img {
+      width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    .team-container {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .team-about-box {
+      background: #1f1f4a;
+      border: 2px solid #4a4aff;
+      border-radius: 16px;
+      padding: 25px 30px;
+      margin-top: 30px;
+      max-width: 900px;
+      text-align: center;
+      color: #cdd0ff;
+      line-height: 1.7;
+    }
+
+    .team-about-box p:last-child {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #2b2b7a;
+      color: #cdd0ff;
+    }
+  }
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>PythaEdu</h1>
+  <p>Pythagoras Edukatif</p>
+</header>
+
+<main class="container">
+  <div class="materi-card">
+    <img src="PROFIL.png" alt="Pythagoras">
+    <div class="materi-card-content">
+      <h2>Teorema Pythagoras</h2>
+      <a href="https://youtu.be/_YjodsEa3cM?si=XbM8UEEWl9P5AxjM" target="_blank" class="link-btn">Video Pembelajaran</a>
+      <a href="https://heyzine.com/flip-book/e099124251.html" target="_blank" class="link-btn">E-Modul</a>
+      <a href="https://docs.google.com/presentation/d/1-2rdq5X2QVN3tlZZvZgFZE4Ma8pJNicC/edit?usp=drive_link&ouid=106418898402325099163&rtpof=true&sd=true" target="_blank" class="link-btn">PPT</a>
+    </div>
+  </div>
+
+  <!-- 3 Pertemuan -->
+  <h2 class="section-title">Pertemuan 1</h2>
+  <div class="box">
+    <div class="item">
+      <h4>Pretest Pertemuan 1</h4>
+      <p>Sebelum mulai materi pertama, kerjakan pretest ini untuk mengetahui sejauh mana kamu sudah 
+         memahami ide dasar tentang segitiga siku-siku dan hubungan panjang sisi yang akan dipelajari.</p>
+      <a href="Soal Pretest.pdf" class="link-btn">Mulai Pretest</a>
+    </div>
+
+     <div class="item">
+      <h4>LKPD Pertemuan 1</h4>
+      <p>Dalam LKPD ini, kamu akan mencoba berbagai aktivitas untuk mengenal konsep Teorema Pythagoras 
+         dan hubungan antar sisi pada segitiga siku-siku dengan cara yang mudah dipahami.</p>
+      <a href="LKPD PERTEMUAN 1.pdf" class="link-btn">Buka LKPD</a>
+    </div>
+  </div>
+
+  <h2 class="section-title">Pertemuan 2</h2>
+  <div class="box">
+    <div class="item">
+      <h4>Pretest Pertemuan 2</h4>
+      <p>Sebelum mulai belajar lanjutan, kerjakan pretest ini dulu ya! Tujuannya untuk melihat kesiapan 
+         kamu dalam memahami soal-soal yang lebih menantang tentang Teorema Pythagoras.</p>
+      <a href="Soal Pretest.pdf" class="link-btn">Mulai Pretest</a>
+    </div>
+
+    <div class="item">
+      <h4>LKPD Pertemuan 2</h4>
+      <p>Pada LKPD pertemuan ini, kamu akan mengerjakan aktivitas yang melatih kamu menerapkan 
+         Teorema Pythagoras dalam beragam soal matematika secara bertahap dan jelas.</p>
+      <a href="LKPD PERTEMUAN 2.pdf" class="link-btn">Buka LKPD</a>
+    </div>
+
+    <div class="item">
+      <h4>Posttest Pertemuan 2</h4>
+      <p>Setelah kegiatan pembelajaran dan diskusi selesai, saatnya melihat sejauh mana kamu bisa 
+         menerapkan Teorema Pythagoras melalui posttest ini.</p>
+      <a href="Soal Posttest - 2.pdf" class="link-btn">Mulai Posttest</a>
+    </div>
+
+    <div class="item">
+      <h4>Refleksi Pertemuan 2</h4>
+      <p>Isi refleksi ini untuk mengevaluasi proses belajarmu di pertemuan kedua — bagian mana yang 
+         mudah, bagian mana yang lebih menantang, dan apa strategi kamu berikutnya.</p>
+      <a href="Soal Refleksi.pdf" class="link-btn">Isi Refleksi</a>
+    </div>
+  </div>
+
+  <h2 class="section-title">Pertemuan 3</h2>
+  <div class="box">
+    <div class="item">
+      <h4>Pretest Pertemuan 3</h4>
+      <p>Pretest ini untuk mengecek lagi pemahamanmu sebelum memasuki sesi penutup pembelajaran 
+         Teorema Pythagoras — agar kamu siap menghadapi tantangan akhir.</p>
+      <a href="Soal Pretest.pdf" class="link-btn">Mulai Pretest</a>
+    </div>
+
+    <div class="item">
+      <h4>LKPD Pertemuan 3</h4>
+      <p>Dalam LKPD ini, kamu akan mempelajari latihan lanjutan untuk memperkuat pemahamanmu dan 
+         menguji kemampuan kamu dalam soal-soal Teorema Pythagoras.</p>
+      <a href="LKPD PERTEMUAN KE 3.pdf" class="link-btn">Buka LKPD</a>
+    </div>
+
+    <div class="item">
+      <h4>Posttest Pertemuan 3</h4>
+      <p>Ini adalah posttest akhir yang akan membantu melihat hasil belajarmu setelah seluruh materi 
+         Teorema Pythagoras selesai. Kerjakan dengan percaya diri ya!</p>
+      <a href="Soal Posttest - 3.pdf" class="link-btn">Mulai Posttest</a>
+    </div>
+   
+    <div class="item">
+      <h4>Refleksi Pertemuan 3</h4>
+      <p>Isi refleksi akhir ini untuk menilai perjalanan belajarmu dari awal sampai akhir materi Teorema 
+         Pythagoras — apa yang sudah kamu kuasai dan apa yang masih ingin kamu pelajari lagi.</p>
+      <a href="Soal Refleksi.pdf" class="link-btn">Isi Refleksi</a>
+    </div>
+  </div>
+
+</main>
+
+<!-- PROFIL TIM -->
+<section class="team-section">
+  <h2>Profil Tim Pengembang</h2>
+  <div class="team-container">
+    <div class="team-card">
+      <h3>Dianita Ayunia</h3>
+      <p>NIM: B2B020031</p>
+    </div>
+    <div class="team-card">
+      <h3>Suci Putri Utami</h3>
+      <p>NIM: B2B023030</p>
+    </div>
+    <div class="team-card">
+      <h3>Hanny Tyasningrum</h3>
+      <p>NIM: B2B023043</p>
+    </div>
+    <div class="team-card">
+      <h3>Muhammad Ezra G.R</h3>
+      <p>NIM: B2B023052</p>
+    </div>
+  <div class="team-about-box">
+  <p>Kami mahasiswa S1 Pendidikan Matematika Universitas Muhammadiyah Semarang yang berkomitmen menyediakan media pembelajaran matematika interaktif berbasis web.</p>
+  <p>Semoga PythaEdu membantu proses belajar kamu!</p>
+  </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 — PythaEdu
+</footer>
+
+</body>
+</html>
